@@ -28,8 +28,13 @@ Or you will get a exception.
 ![](https://puu.sh/AlQ2T/52574e8588.png)
 
 6. Let your phone connect your LAN,open start phone browser in input: `http://github.mao-yu.net/OsuDataDistributeRestful/rtpp.html?host=(YourPCLocalIP)`
+<br/>
 for example :`http://github.mao-yu.net/OsuDataDistributeRestful/rtpp.html?host=127.0.0.1`
-<br/> if you dont know what's your pc local ip.You can google or try these address:
+<br/> 
+if you dont know what's your pc local ip.You can google or try these address:
 ![](https://puu.sh/AlQir/abf5ef2ffc.png)
 if you input and show successfully. Enjoy!
 ![](https://puu.sh/AA6DY/bf88cad3f6.png)
+
+<br/>
+If you have any problem , You can take a issue or email me for help.
