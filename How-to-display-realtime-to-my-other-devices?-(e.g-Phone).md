@@ -2,7 +2,7 @@ OsuDataDistributeRestful is provide a lot of [RESTFUL style API](https://github.
 
 **Simple on phone in LAN**
 
-***If your rtpp.html/rtbpm.html/... does not display text when playing, please check that the port 10800, 10801 is already open in the firewall.([How to open port?](https://github.com/OsuSync/OsuDataDistributeRestful/wiki/How-to-open-port%3F))***
+***If your rtpp.html/rtbpm.html/... does not display text when playing, please check that the port 10800, 10801 is already open in the firewall.([How to open firewall ports?](https://github.com/OsuSync/OsuDataDistributeRestful/wiki/How-to-open-firewall-ports%3F))***
 1. Download [Sync](https://github.com/OsuSync/Sync/releases) and extract it to folder you like (**Check your zip file if is locked**).
 2. Download [RealTimePPDisplayer(v1.3.3 latest)](https://github.com/OsuSync/RealTimePPDisplayer/releases) and [OsuDataDistributeRestful](https://github.com/OsuSync/OsuDataDistributeRestful/releases) and extract it to Sync root folder,then open Sync.exe, program will be automatic to download&install other plugins which this plugin requires.
 ![](https://puu.sh/AlPlc/99140f6b07.png)
