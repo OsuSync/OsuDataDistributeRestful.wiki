@@ -1,6 +1,8 @@
 OsuDataDistributeRestful is provide a lot of [RESTFUL style API](https://github.com/OsuSync/OsuDataDistributeRestful#api) for using.You can get data anywhere through http request.So, how to do display these info on my devices? 😄 
 
 **Simple on phone in LAN**
+
+***If your rtpp.html/rtbpm.html/... does not display text when playing, please check that the port 10800, 10801 is already open in the firewall.***
 1. Download [Sync](https://github.com/OsuSync/Sync/releases) and extract it to folder you like (**Check your zip file if is locked**).
 2. Download [RealTimePPDisplayer(v1.3.3 latest)](https://github.com/OsuSync/RealTimePPDisplayer/releases) and [OsuDataDistributeRestful](https://github.com/OsuSync/OsuDataDistributeRestful/releases) and extract it to Sync root folder,then open Sync.exe, program will be automatic to download&install other plugins which this plugin requires.
 ![](https://puu.sh/AlPlc/99140f6b07.png)
