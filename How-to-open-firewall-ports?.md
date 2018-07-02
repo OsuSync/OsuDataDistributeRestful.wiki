@@ -7,5 +7,3 @@
 6.	Select Allow the connection in the next window and hit Next.
 7.	Select the network type as you see fit and click Next.
 8.	Name the rule something meaningful and click Finish.
-
-![](https://image.ibb.co/evXaEy/1.png)
