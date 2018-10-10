@@ -1,8 +1,9 @@
 # Auto
-1.Click Right [open_firewall_port.bat](https://github.com/OsuSync/OsuDataDistributeRestful/blob/master/open_firewall_port.bat).
-2. Right click "Raw"
-3. Save as...
-4. Right "open_firewall_port.bat" and select "Run as Administrator".
+
+1.    Click Right [open_firewall_port.bat](https://github.com/OsuSync/OsuDataDistributeRestful/blob/master/open_firewall_port.bat).
+2.    Right click "Raw"
+3.    Save as...
+4.    Right "open_firewall_port.bat" and select "Run as Administrator".
 
 
 # Manual
