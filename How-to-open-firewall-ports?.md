@@ -1,7 +1,9 @@
 # Auto
-note: right click "Raw" -> Save as...
+1.Click Right [open_firewall_port.bat](https://github.com/OsuSync/OsuDataDistributeRestful/blob/master/open_firewall_port.bat).
+2. Right click "Raw"
+3. Save as...
+4. Right "open_firewall_port.bat" and select "Run as Administrator".
 
-[open_firewall_port.bat](https://github.com/OsuSync/OsuDataDistributeRestful/blob/master/open_firewall_port.bat)
 
 # Manual
 [Tomshardware](https://www.tomshardware.com/news/how-to-open-firewall-ports-in-windows-10,36451.html)
