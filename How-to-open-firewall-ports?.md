@@ -1,3 +1,9 @@
+# Auto
+note: right click "Raw" -> Save as...
+
+[open_firewall_port.bat](https://github.com/OsuSync/OsuDataDistributeRestful/blob/master/open_firewall_port.bat)
+
+# Manual
 [Tomshardware](https://www.tomshardware.com/news/how-to-open-firewall-ports-in-windows-10,36451.html)
 1.	Navigate to Control Panel, System and Security and Windows Firewall.
 2.	Select Advanced settings and highlight Inbound Rules in the left pane.
@@ -7,3 +13,4 @@
 6.	Select Allow the connection in the next window and hit Next.
 7.	Select the network type as you see fit and click Next.
 8.	Name the rule something meaningful and click Finish.
+
